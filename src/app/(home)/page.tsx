@@ -3,6 +3,7 @@ import ArrowLink from "@/components/ArrowLink";
 
 import DuskLogo from "../../../public/Dusk.png";
 import GeorgiaTechLogo from "../../../public/Georgia Tech.png";
+import BrimLogo from "@/components/BrimLogo";
 import MagicLogo from "@/components/MagicLogo";
 import SunoLogo from "@/components/SunoLogo";
 import Portrait from "../../../public/portrait.png";
@@ -61,6 +62,14 @@ export default function Home() {
             pushr
           </ArrowLink>
           , a smart push-up tracking and social workout app
+        </span>
+        ,{" "}
+        <span className="text-blue-700 dark:text-blue-400">
+          <span className="whitespace-nowrap">
+            <BrimLogo className="inline-block mb-1" size="22px" />{" "}
+            <ArrowLink href="https://brim.joogps.com">Brim</ArrowLink>
+          </span>
+          , a browser made for iPhone Duo
         </span>
         ,{" "}
         <span className="text-purple-900 dark:text-purple-300">
