@@ -1,9 +1,9 @@
 import Image from "next/image";
 import ArrowLink from "@/components/ArrowLink";
 
-import BrimLogo from "../../../public/Brim.png";
 import DuskLogo from "../../../public/Dusk.png";
 import GeorgiaTechLogo from "../../../public/Georgia Tech.png";
+import BrimLogo from "@/components/BrimLogo";
 import MagicLogo from "@/components/MagicLogo";
 import SunoLogo from "@/components/SunoLogo";
 import Portrait from "../../../public/portrait.png";
@@ -66,14 +66,7 @@ export default function Home() {
         ,{" "}
         <span className="text-blue-700 dark:text-blue-400">
           <span className="whitespace-nowrap">
-            <Image
-              className="inline-block mb-1"
-              src={BrimLogo}
-              alt="Brim"
-              width="22"
-              height="22"
-            ></Image>
-            {"\u00A0"}
+            <BrimLogo className="inline-block mb-1" size="22px" />{" "}
             <ArrowLink href="https://brim.joogps.com">Brim</ArrowLink>
           </span>
           , a browser made for iPhone Duo
